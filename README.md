@@ -17,6 +17,10 @@ just check   # run all checks (lint, type-check, audit)
 just build   # production build to frontend/dist/
 ```
 
+Pushing to `main` builds `frontend/` and publishes it to GitHub Pages via
+`.github/workflows/deploy.yml`:
+<https://christian-andersen.github.io/andersen-games/>.
+
 ## House Price Guesser data
 
 The game's `data.json` and photos are generated from the Domain scraper's output in
